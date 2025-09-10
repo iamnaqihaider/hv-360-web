@@ -1,36 +1,100 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# HV-360 Dashboard
+
+A modern, responsive dashboard application built with Next.js, TypeScript, and Tailwind CSS.
+
+## Features
+
+- **Responsive Design**: Mobile-first approach with responsive grid layouts
+- **Interactive Charts**: Multiple chart types using Recharts library
+  - Line Charts
+  - Bar Charts
+  - Pie Charts
+  - Area Charts
+- **Statistics Cards**: Key metrics display with trend indicators
+- **Modern UI**: Clean, professional interface with Tailwind CSS
+- **Sidebar Navigation**: Collapsible sidebar for easy navigation
+- **Top Navigation Bar**: User profile, notifications, and settings
+
+## Tech Stack
+
+- **Framework**: Next.js 14 with App Router
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Charts**: Recharts
+- **Icons**: Lucide React
+- **Package Manager**: npm
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
+- Node.js 18+ 
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone <repository-url>
+cd hv-360
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Install dependencies:
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Run the development server:
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+src/
+├── app/
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── page.tsx
+└── components/
+    └── dashboard/
+        ├── Dashboard.tsx          # Main dashboard component
+        ├── Navbar.tsx            # Top navigation bar
+        └── charts/
+            ├── LineChart.tsx     # Line chart component
+            ├── BarChart.tsx      # Bar chart component
+            ├── PieChart.tsx      # Pie chart component
+            ├── AreaChart.tsx     # Area chart component
+            └── StatsCard.tsx     # Statistics card component
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Components
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Dashboard
+The main dashboard component that orchestrates all other components and provides the overall layout.
 
-## Deploy on Vercel
+### Chart Components
+- **LineChart**: Displays trend data over time
+- **BarChart**: Shows comparative data across categories
+- **PieChart**: Represents data distribution
+- **AreaChart**: Shows cumulative data trends
+- **StatsCard**: Displays key metrics with trend indicators
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+##
+- Create .env file and add these info
+NEXT_PUBLIC_API_URL=http://localhost:5555
+JWT_SECRET=hv360_medical_dashboard_secret_key_2024
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Available Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run start` - Start production server
+- `npm run lint` - Run ESLint
+
+## License
+
+This project is licensed under the MIT License.
